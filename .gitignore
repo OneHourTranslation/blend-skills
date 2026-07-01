@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node (reserved for future tooling — publish scripts, test harness)
+node_modules/
+.env
+.env.local
+
+# Local credentials must never be committed
+.blend/
+credentials.json
+env.local
+env.*.local
+
+# Trusted dev-instance certs (public certs, but instance-specific — keep local)
+*.pem
